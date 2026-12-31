@@ -1,0 +1,205 @@
+{
+ "scenes": [
+  {
+   "image": "../2027-01/story/Story_03.jpg",
+   "sec": 1.5,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "lines": [
+    [
+     "MILA HAS",
+     150,
+     "white"
+    ],
+    [
+     "2 SIDES",
+     200,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/story/Story_08.jpg",
+   "sec": 0.75,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.1
+   ],
+   "lines": [
+    [
+     "LIFTS",
+     210,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india/India_02.jpg",
+   "sec": 0.75,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "focus": [
+    0.45,
+    0.1
+   ],
+   "lines": [
+    [
+     "SNACKS",
+     210,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/story/Story_12.jpg",
+   "sec": 0.75,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "lines": [
+    [
+     "SWEATS",
+     210,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india/India_04.jpg",
+   "sec": 0.75,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "focus": [
+    0.95,
+    0.1
+   ],
+   "lines": [
+    [
+     "COOKS",
+     210,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/story/Story_15.jpg",
+   "sec": 0.7,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.1
+   ],
+   "lines": [
+    [
+     "RUNS",
+     210,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india/India_05.jpg",
+   "sec": 0.7,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "focus": [
+    0.8,
+    0.1
+   ],
+   "lines": [
+    [
+     "SHARES",
+     210,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/story/Story_20.jpg",
+   "sec": 0.7,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.1
+   ],
+   "lines": [
+    [
+     "FLEXES",
+     210,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india/India_08.jpg",
+   "sec": 0.8,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "focus": [
+    0.4,
+    0.1
+   ],
+   "lines": [
+    [
+     "LAUGHS",
+     210,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india/India_01.jpg",
+   "sec": 2.4,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.75,
+    0.1
+   ],
+   "lines": [
+    [
+     "YOUR 2027:",
+     140,
+     "white"
+    ],
+    [
+     "GYM OR FOOD?",
+     180,
+     "pink"
+    ]
+   ],
+   "button": "COMMENT 1 OR 2"
+  }
+ ]
+}
