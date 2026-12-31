@@ -8,18 +8,18 @@
     1.1
    ],
    "focus": [
-    0.5,
+    0.6,
     0.2
    ],
    "lines": [
     [
-     "MILA",
-     160,
+     "MILA + 5 MEN",
+     165,
      "white"
     ],
     [
-     "VS. 5 MEN",
-     190,
+     "ON ONE ROPE",
+     165,
      "pink"
     ]
    ]
@@ -37,7 +37,7 @@
    ],
    "lines": [
     [
-     "ALL OF THEM",
+     "THEY STRUGGLE",
      175,
      "white"
     ]
@@ -56,8 +56,8 @@
    ],
    "lines": [
     [
-     "JUST HER",
-     190,
+     "SHE DOESN'T",
+     180,
      "pink"
     ]
    ]
@@ -70,41 +70,41 @@
     2.2
    ],
    "focus": [
-    0.2,
-    0.55
+    0.0,
+    0.75
    ],
    "lines": [
     [
-     "DON'T LET GO",
-     175,
+     "BUT WAIT...",
+     180,
      "white"
     ]
    ]
   },
   {
    "image": "../2027-01/india_src/23.jpg",
-   "sec": 2.2,
+   "sec": 2.4,
    "zoom": [
     1.25,
     1.0
    ],
    "focus": [
-    0.5,
+    0.4,
     0.2
    ],
    "lines": [
     [
-     "WHO LETS GO",
-     130,
+     "WHO'S ON",
+     140,
      "white"
     ],
     [
-     "FIRST?",
-     190,
+     "THE OTHER END?",
+     170,
      "pink"
     ]
    ],
-   "button": "HER OR THEM?"
+   "button": "DROP YOUR GUESS"
   }
  ]
 }
