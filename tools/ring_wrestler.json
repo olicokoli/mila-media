@@ -1,0 +1,110 @@
+{
+ "scenes": [
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 3.0,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "lines": [
+    [
+     "MILA",
+     190,
+     "pink"
+    ],
+    [
+     "VS. THE WRESTLER",
+     150,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 2.2,
+   "zoom": [
+    2.0,
+    2.35
+   ],
+   "focus": [
+    1,
+    0.1
+   ],
+   "lines": [
+    [
+     "HE'S NOT PLAYING",
+     165,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 1.4666666666666666,
+   "zoom": [
+    2.3,
+    2.0
+   ],
+   "focus": [
+    0.35,
+    0.12
+   ],
+   "lines": [
+    [
+     "SHE'S SMILING?!",
+     175,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 1.8,
+   "zoom": [
+    1.9,
+    2.6
+   ],
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "lines": [
+    [
+     "3... 2... 1...",
+     190,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 2.7,
+   "zoom": [
+    1.3,
+    1.0
+   ],
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "lines": [
+    [
+     "WHO",
+     130,
+     "white"
+    ],
+    [
+     "TAKES IT?",
+     180,
+     "pink"
+    ]
+   ],
+   "button": "HER OR HIM?"
+  }
+ ]
+}

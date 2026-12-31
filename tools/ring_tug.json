@@ -1,0 +1,110 @@
+{
+ "scenes": [
+  {
+   "image": "../2027-01/india_src/23.jpg",
+   "sec": 2.7666666666666666,
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "lines": [
+    [
+     "MILA + 5 MEN",
+     165,
+     "white"
+    ],
+    [
+     "ON ONE ROPE",
+     165,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/23.jpg",
+   "sec": 2.3333333333333335,
+   "zoom": [
+    2.1,
+    2.4
+   ],
+   "focus": [
+    0.95,
+    0.12
+   ],
+   "lines": [
+    [
+     "THEY STRUGGLE",
+     175,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/23.jpg",
+   "sec": 1.6,
+   "zoom": [
+    2.3,
+    2.0
+   ],
+   "focus": [
+    0.3,
+    0.12
+   ],
+   "lines": [
+    [
+     "SHE DOESN'T",
+     180,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/23.jpg",
+   "sec": 2.066666666666667,
+   "zoom": [
+    1.8,
+    2.4
+   ],
+   "focus": [
+    0,
+    0.75
+   ],
+   "lines": [
+    [
+     "BUT WAIT...",
+     180,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/23.jpg",
+   "sec": 3.066666666666667,
+   "zoom": [
+    1.25,
+    1.0
+   ],
+   "focus": [
+    0.4,
+    0.2
+   ],
+   "lines": [
+    [
+     "WHO'S ON",
+     140,
+     "white"
+    ],
+    [
+     "THE OTHER END?",
+     170,
+     "pink"
+    ]
+   ],
+   "button": "DROP YOUR GUESS"
+  }
+ ]
+}
