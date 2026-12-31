@@ -1,0 +1,5 @@
+{"scenes":[
+{"image":"../2027-01/startbilder/Mila_vs_Truck_Startbild.png","sec":2,"zoom":[1.45,1.6],"focus":[0.12,0.12],"lines":[["MILA VS.",150,"white"],["EVERYTHING",170,"pink"]]},
+{"image":"../2027-01/startbilder/Mila_vs_Tire_Startbild.png","sec":1,"zoom":[1.1,1.0],"badge":"2","lines":[["THE TIRE",178,"white"]]},
+{"image":"../2027-01/story/Story_03.jpg","sec":1,"lines":[["LEVEL 7",92,"pink"],["HEAVY SQUAT",168,"white"]],"progress":[7,8]},
+{"image":"../2027-01/startbilder/Mila_vs_Giant_Startbild.png","sec":2,"zoom":[1.4,1.55],"focus":[0.3,0.12],"lines":[["WHO SHOULD SHE",112,"white"],["BEAT FIRST?",150,"pink"]],"button":"COMMENT 1, 2 OR 3"}]}
