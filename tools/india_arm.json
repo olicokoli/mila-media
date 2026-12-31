@@ -1,0 +1,110 @@
+{
+ "scenes": [
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 1.6,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "lines": [
+    [
+     "SHE CHALLENGED",
+     150,
+     "white"
+    ],
+    [
+     "THE WRESTLER",
+     170,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 1.0,
+   "zoom": [
+    2.1,
+    2.3
+   ],
+   "focus": [
+    1.0,
+    0.1
+   ],
+   "lines": [
+    [
+     "HE'S SERIOUS",
+     175,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 1.0,
+   "zoom": [
+    2.2,
+    2.0
+   ],
+   "focus": [
+    0.35,
+    0.12
+   ],
+   "lines": [
+    [
+     "SHE'S SMILING",
+     175,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 1.2,
+   "zoom": [
+    2.0,
+    2.5
+   ],
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "lines": [
+    [
+     "3... 2... 1...",
+     190,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 2.2,
+   "zoom": [
+    1.25,
+    1.0
+   ],
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "lines": [
+    [
+     "WHO",
+     130,
+     "white"
+    ],
+    [
+     "WINS THIS?",
+     180,
+     "pink"
+    ]
+   ],
+   "button": "HER OR HIM?"
+  }
+ ]
+}

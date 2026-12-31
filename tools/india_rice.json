@@ -1,0 +1,110 @@
+{
+ "scenes": [
+  {
+   "image": "../2027-01/india_src/24.jpg",
+   "sec": 1.6,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.1
+   ],
+   "lines": [
+    [
+     "100 KG OF RICE",
+     165,
+     "white"
+    ],
+    [
+     "CAN SHE LIFT IT?",
+     150,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/24.jpg",
+   "sec": 1.0,
+   "zoom": [
+    2.0,
+    2.2
+   ],
+   "focus": [
+    0.0,
+    0.08
+   ],
+   "lines": [
+    [
+     "50 KG",
+     210,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/24.jpg",
+   "sec": 1.0,
+   "zoom": [
+    2.0,
+    2.2
+   ],
+   "focus": [
+    1.0,
+    0.08
+   ],
+   "lines": [
+    [
+     "+ 50 KG",
+     210,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/24.jpg",
+   "sec": 1.3,
+   "zoom": [
+    2.3,
+    2.0
+   ],
+   "focus": [
+    0.5,
+    0.08
+   ],
+   "lines": [
+    [
+     "THAT LOOK...",
+     165,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/24.jpg",
+   "sec": 2.2,
+   "zoom": [
+    1.3,
+    1.0
+   ],
+   "focus": [
+    0.5,
+    0.1
+   ],
+   "lines": [
+    [
+     "COULD YOU",
+     130,
+     "white"
+    ],
+    [
+     "DO IT?",
+     190,
+     "pink"
+    ]
+   ],
+   "button": "COMMENT YES OR NO"
+  }
+ ]
+}
