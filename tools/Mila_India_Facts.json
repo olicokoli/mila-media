@@ -1,0 +1,173 @@
+{
+ "scenes": [
+  {
+   "image": "../2027-01/india_src/13.jpg",
+   "sec": 1.8666666666666667,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.1
+   ],
+   "lines": [
+    [
+     "3 INDIA FACTS",
+     170,
+     "white"
+    ],
+    [
+     "THAT SOUND FAKE",
+     165,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/11.jpg",
+   "sec": 2.466666666666667,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.6,
+    0.05
+   ],
+   "lines": [
+    [
+     "THE TAJ MAHAL",
+     165,
+     "white"
+    ],
+    [
+     "GETS MUD FACIALS",
+     160,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/11.jpg",
+   "sec": 2.5,
+   "zoom": [
+    1.9,
+    2.2
+   ],
+   "focus": [
+    0.9,
+    0.0
+   ],
+   "lines": [
+    [
+     "A SPA DAY",
+     190,
+     "white"
+    ],
+    [
+     "FOR MARBLE",
+     180,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/12.jpg",
+   "sec": 2.6666666666666665,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.6,
+    0.1
+   ],
+   "lines": [
+    [
+     "PINK CITY.",
+     190,
+     "pink"
+    ],
+    [
+     "BY LAW.",
+     200,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india/India_01.jpg",
+   "sec": 2.433333333333333,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.6,
+    0.1
+   ],
+   "lines": [
+    [
+     "1 SNACK.",
+     190,
+     "white"
+    ],
+    [
+     "ABOUT 12 NAMES.",
+     175,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india/India_01.jpg",
+   "sec": 2.1333333333333333,
+   "zoom": [
+    1.5,
+    1.7
+   ],
+   "focus": [
+    0.45,
+    0.25
+   ],
+   "lines": [
+    [
+     "PANI PURI?",
+     165,
+     "white"
+    ],
+    [
+     "GOLGAPPA? PUCHKA?",
+     150,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india/India_08.jpg",
+   "sec": 1.9666666666666666,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.4,
+    0.1
+   ],
+   "lines": [
+    [
+     "WHAT DO YOU",
+     140,
+     "white"
+    ],
+    [
+     "CALL IT?",
+     205,
+     "pink"
+    ]
+   ],
+   "button": "TELL ME IN THE COMMENTS"
+  }
+ ]
+}

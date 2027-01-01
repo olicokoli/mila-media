@@ -1,0 +1,145 @@
+{
+ "scenes": [
+  {
+   "image": "../2027-01/story/Story_20.jpg",
+   "sec": 1.8666666666666667,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.5,
+    0.1
+   ],
+   "lines": [
+    [
+     "YOU'RE DOING",
+     150,
+     "white"
+    ],
+    [
+     "THESE 3 WRONG",
+     175,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/story/Story_01.jpg",
+   "sec": 2.466666666666667,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "focus": [
+    0.4,
+    0.3
+   ],
+   "lines": [
+    [
+     "DEADLIFT:",
+     150,
+     "pink"
+    ],
+    [
+     "BAR CLOSE TO LEGS",
+     155,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/story/Story_19.jpg",
+   "sec": 1.7,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "lines": [
+    [
+     "SQUAT:",
+     150,
+     "pink"
+    ],
+    [
+     "PUSH THE FLOOR AWAY",
+     140,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/story/Story_16.jpg",
+   "sec": 2.533333333333333,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "lines": [
+    [
+     "ROW:",
+     150,
+     "pink"
+    ],
+    [
+     "ELBOW TO YOUR HIP",
+     155,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/story/Story_04.jpg",
+   "sec": 2.033333333333333,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.1
+   ],
+   "lines": [
+    [
+     "SAVE THIS",
+     200,
+     "pink"
+    ]
+   ],
+   "button": "SEND IT TO YOUR GYM BUDDY"
+  },
+  {
+   "image": "../2027-01/story/Story_20.jpg",
+   "sec": 2.2666666666666666,
+   "zoom": [
+    1.3,
+    1.1
+   ],
+   "focus": [
+    0.45,
+    0.1
+   ],
+   "lines": [
+    [
+     "WHICH ONE",
+     150,
+     "white"
+    ],
+    [
+     "WAS YOU?",
+     205,
+     "pink"
+    ]
+   ],
+   "button": "COMMENT 1, 2 OR 3"
+  }
+ ]
+}
