@@ -1,0 +1,184 @@
+{
+ "scenes": [
+  {
+   "image": "../2027-01/story/Story_15.jpg",
+   "sec": 2.3666666666666667,
+   "zoom": [
+    1.2,
+    1.34
+   ],
+   "focus": [
+    0.6,
+    0.12
+   ],
+   "lines": [
+    [
+     "YOUR 2027",
+     150,
+     "white"
+    ],
+    [
+     "GYM PLAN",
+     180,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/story/Story_02.jpg",
+   "sec": 1.5,
+   "zoom": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "lines": [
+    [
+     "WEEK 1",
+     100,
+     "pink"
+    ],
+    [
+     "UNSTOPPABLE",
+     170,
+     "white"
+    ]
+   ],
+   "progress": [
+    1,
+    4
+   ]
+  },
+  {
+   "image": "../2027-01/story/Story_03.jpg",
+   "sec": 1.4666666666666666,
+   "zoom": [
+    1.16,
+    1.02
+   ],
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "lines": [
+    [
+     "WEEK 2",
+     100,
+     "pink"
+    ],
+    [
+     "EVERYTHING HURTS",
+     150,
+     "white"
+    ]
+   ],
+   "progress": [
+    2,
+    4
+   ]
+  },
+  {
+   "image": "../2027-01/story/Story_04.jpg",
+   "sec": 1.8333333333333333,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "lines": [
+    [
+     "WEEK 3",
+     100,
+     "pink"
+    ],
+    [
+     "\"JUST RESTING\"",
+     160,
+     "white"
+    ]
+   ],
+   "progress": [
+    3,
+    4
+   ]
+  },
+  {
+   "image": "../2027-01/story/Story_06.jpg",
+   "sec": 1.9,
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "lines": [
+    [
+     "WEEK 4",
+     100,
+     "pink"
+    ],
+    [
+     "ANYBODY HERE?!",
+     170,
+     "white"
+    ]
+   ],
+   "progress": [
+    4,
+    4
+   ]
+  },
+  {
+   "image": "../2027-01/story/Story_12.jpg",
+   "sec": 1.0,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "lines": [
+    [
+     "ONLY MILA!",
+     210,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/story/Story_05.jpg",
+   "sec": 2.8333333333333335,
+   "zoom": [
+    1.12,
+    1.26
+   ],
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "lines": [
+    [
+     "WHICH WEEK DO",
+     130,
+     "white"
+    ],
+    [
+     "YOU DISAPPEAR?",
+     165,
+     "pink"
+    ]
+   ],
+   "button": "COMMENT 1, 2, 3 OR 4"
+  }
+ ]
+}
