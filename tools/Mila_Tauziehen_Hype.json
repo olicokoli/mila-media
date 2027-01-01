@@ -1,0 +1,153 @@
+{
+ "scenes": [
+  {
+   "image": "../2027-01/india_src/23.jpg",
+   "sec": 1.4666666666666666,
+   "zoom": [
+    1.8,
+    2.3
+   ],
+   "focus": [
+    0,
+    0.75
+   ],
+   "lines": [
+    [
+     "NOBODY BELIEVES",
+     160,
+     "white"
+    ],
+    [
+     "THIS ROPE",
+     190,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/23.jpg",
+   "sec": 0.8333333333333334,
+   "zoom": [
+    2.1,
+    2.4
+   ],
+   "focus": [
+    0.95,
+    0.12
+   ],
+   "lines": [
+    [
+     "5 GIANTS!",
+     210,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/23.jpg",
+   "sec": 0.8,
+   "zoom": [
+    2.3,
+    2.0
+   ],
+   "focus": [
+    0.3,
+    0.12
+   ],
+   "lines": [
+    [
+     "PLUS MILA!",
+     210,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/23.jpg",
+   "sec": 1.2,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "lines": [
+    [
+     "PULLING WITH",
+     130,
+     "white"
+    ],
+    [
+     "EVERYTHING!",
+     200,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/23.jpg",
+   "sec": 1.0333333333333334,
+   "zoom": [
+    2.4,
+    2.6
+   ],
+   "focus": [
+    0.95,
+    0.1
+   ],
+   "lines": [
+    [
+     "STILL LOSING?!",
+     190,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/23.jpg",
+   "sec": 1.4,
+   "zoom": [
+    1.7,
+    2.5
+   ],
+   "focus": [
+    0,
+    0.8
+   ],
+   "lines": [
+    [
+     "WHAT IS THAT?!",
+     195,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/23.jpg",
+   "sec": 1.6333333333333333,
+   "zoom": [
+    1.25,
+    1.0
+   ],
+   "focus": [
+    0.4,
+    0.2
+   ],
+   "lines": [
+    [
+     "WHO'S ON",
+     140,
+     "white"
+    ],
+    [
+     "THE OTHER END?",
+     170,
+     "pink"
+    ]
+   ],
+   "button": "DROP YOUR GUESS"
+  }
+ ]
+}

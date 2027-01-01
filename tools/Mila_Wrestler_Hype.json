@@ -1,0 +1,200 @@
+{
+ "scenes": [
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 1.1666666666666667,
+   "zoom": [
+    1.9,
+    2.4
+   ],
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "lines": [
+    [
+     "THIS SHOULD",
+     150,
+     "white"
+    ],
+    [
+     "NOT BE POSSIBLE",
+     170,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 0.9,
+   "zoom": [
+    2.0,
+    2.3
+   ],
+   "focus": [
+    1,
+    0.1
+   ],
+   "lines": [
+    [
+     "A GIANT WRESTLER",
+     165,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 0.7666666666666667,
+   "zoom": [
+    2.3,
+    2.0
+   ],
+   "focus": [
+    0.35,
+    0.12
+   ],
+   "lines": [
+    [
+     "AGAINST HER?!",
+     190,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 0.6666666666666666,
+   "zoom": [
+    2.4,
+    2.6
+   ],
+   "focus": [
+    1,
+    0.08
+   ],
+   "lines": [
+    [
+     "HE'S SHAKING!",
+     185,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 0.7,
+   "zoom": [
+    1.7,
+    2.0
+   ],
+   "focus": [
+    1,
+    0.3
+   ],
+   "lines": [
+    [
+     "HE'S LOSING IT!",
+     185,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 0.9666666666666667,
+   "zoom": [
+    2.6,
+    2.2
+   ],
+   "focus": [
+    0.33,
+    0.12
+   ],
+   "lines": [
+    [
+     "SHE'S SMILING?!",
+     190,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 0.6333333333333333,
+   "zoom": [
+    1.8,
+    1.9
+   ],
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "lines": [
+    [
+     "3",
+     330,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 0.5666666666666667,
+   "zoom": [
+    2.1,
+    2.2
+   ],
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "lines": [
+    [
+     "2",
+     330,
+     "pink"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 0.5333333333333333,
+   "zoom": [
+    2.4,
+    2.6
+   ],
+   "focus": [
+    0.75,
+    0.4
+   ],
+   "lines": [
+    [
+     "1",
+     330,
+     "white"
+    ]
+   ]
+  },
+  {
+   "image": "../2027-01/india_src/22.jpg",
+   "sec": 1.7666666666666666,
+   "zoom": [
+    1.3,
+    1.0
+   ],
+   "focus": [
+    0.6,
+    0.2
+   ],
+   "lines": [
+    [
+     "WHO WINS?!",
+     200,
+     "pink"
+    ]
+   ],
+   "button": "COMMENT: HER OR HIM"
+  }
+ ]
+}
