@@ -46,9 +46,11 @@ SH=[];V=[];T=0
 def add(sec):
     global T;T+=sec
 a=say("Fifteen nail looks for twenty twenty-seven.",.98);V.append((.15,a));s=max(2.6,len(a)/SR+.35);SH.append((16,layer(intro),s));T=s;spark=[];n=0
+SAY=["Timeless. Classic red.","French forever.","Milky white. You can't go wrong.","Date night. Dark cherry.","Black and gold.","Rose gold chrome. They'll notice.","Quiet luxury. Glazed pearl.","Gold whisper.","Soft mocha. If you know, you know.","Romantic. Ballet pink.","Silk shimmer.","Champagne sparkle. Soft, but never boring.","The showstoppers. Midnight sapphire.","Golden bloom.","And this one. Emerald marble."]
 for g,line,L in G:
-    a=say(line,.98);V.append((T+.1,a));per=round(max(1.05,(len(a)/SR+.4)/3)*F)/F;spark.append(T);print(g,round(len(a)/SR,2),per)
-    for i,name in L:n+=1;SH.append((i,nail(g,n,name),per));T+=per
+    spark.append(T)
+    for i,name in L:
+        a=say(SAY[n],.95);n+=1;V.append((T+.25,a));per=round(max(2.1,len(a)/SR+.75)*F)/F;print(name,round(per,2));SH.append((i,nail(g,n,name),per));T+=per
 a=say("Which number is so you? Save it for your next appointment.",.98);V.append((T+.15,a));e=len(a)/SR+1.1;SH.append((17,layer(outro),e));T+=e
 m=np.zeros(int((T+2)*SR))
 for t,a in V:s=int(t*SR);m[s:s+len(a)]+=a
@@ -64,13 +66,13 @@ sd=(1-np.clip((yy-1130)/330,0,1)*.62)[:,None,None]
 for c,(i,ov,sec) in enumerate(SH):
     im=fit(i);nf=round(sec*F);mila=i>15
     for j in range(nf):
-        q=j/nf;z=(1.0+.06*q) if not mila else (1.12+.10*q);w=W*1.08/z;h=H*1.08/z if not mila else H*1.08/z;w=min(w,im.width);h=w*H/W
+        q=j/nf;z=(1.0+.05*q) if not mila else (1.12+.10*q);w=W*1.08/z;h=H*1.08/z if not mila else H*1.08/z;w=min(w,im.width);h=w*H/W
         x=(im.width-w)*(.5 if not mila else .42);y=(im.height-h)*(.12 if not mila else .05)
         fr=im.resize((W,H),Image.BICUBIC,box=(x,y,x+w,y+h));fr=Image.fromarray((np.asarray(fr)*sd).astype(np.uint8))
         o=ov
         if j<8 and c: o=ov.copy();o.putalpha(ov.split()[3].point(lambda v:int(v*(j+1)/9)))
         fr.paste(o,(0,0),o)
-        if prev is not None and j<6:fr=Image.blend(prev,fr,(j+1)/7)
+        if prev is not None and j<11:fr=Image.blend(prev,fr,(j+1)/12)
         if j==nf-1:prev=fr
         if 'gal' in sys.argv and j==nf//2:fr.save(N+f'gal/Nail_{c+1:02}.jpg',quality=93)
         p.stdin.write(fr.tobytes())
